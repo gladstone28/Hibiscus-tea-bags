@@ -1,34 +1,29 @@
+# 🌺 Hibiscus Tea: Benefits vs. Side Effects 🍵
 
-Here are some of the main health benefits:
+---
 
-✅ Potential Benefits
+## 📊 Comparison Chart
 
-Blood Pressure Support
-Studies suggest hibiscus tea may help lower high blood pressure (hypertension) when consumed regularly.
+| **Health Benefits** | **Possible Side Effects / Cautions** |
+|----------------------|---------------------------------------|
+| 🌿 Lowers **blood pressure** naturally | ⚠️ May **interact with blood pressure medications** |
+| 💪 Rich in **antioxidants** (anthocyanins, Vitamin C) | 😵 May cause **dizziness** in people with low blood pressure |
+| ❤️ Supports **heart health** (cholesterol & circulation) | 💊 Can **interfere with diuretics** and some heart medicines |
+| ⚖️ May help with **weight management** | 🚫 Not recommended during **pregnancy or breastfeeding** |
+| 🌱 Supports **liver health** | 🤢 May cause **mild stomach upset** (due to acidity) |
+| 🛡️ Boosts **immune system** & reduces inflammation | 🩸 May interact with **blood-thinning drugs** |
 
-Rich in Antioxidants
-It contains anthocyanins and vitamin C, which help fight free radicals and reduce oxidative stress.
+---
 
-Heart Health
-By supporting lower blood pressure and cholesterol levels, hibiscus may promote cardiovascular health.
+## ✅ Best For
+Adults looking for a **natural, caffeine-free, antioxidant-rich tea**.  
 
-Weight Management
-Some research indicates hibiscus extract may help reduce body fat and improve metabolism.
+## ⚠️ Avoid / Be Cautious If
+- You are **pregnant** or **breastfeeding**  
+- You are taking **blood pressure medication**  
+- You are on **heart medications, diuretics, or blood thinners**  
 
-Liver Health
-Certain studies show hibiscus may support healthy liver function.
+---
 
-Anti-inflammatory & Immune Support
-The antioxidants and vitamin C in hibiscus may help strengthen immunity and reduce inflammation.
-
-⚠️ Things to Watch Out For
-
-Blood Pressure: If you already take medication for high or low blood pressure, hibiscus may amplify the effect.
-
-Pregnancy & Breastfeeding: Not enough studies confirm safety, so it’s best avoided during pregnancy.
-
-Medication Interactions: Hibiscus may interact with diuretics, heart medications, and blood-thinning drugs.
-
-Acidity: Some people may experience mild stomach upset due to its natural tartness.
-
-👉 In moderation (1–2 cups daily), hibiscus tea bags can be a healthy addition to your diet—especially if unsweetened.
+🌺🌸🌺🌸🌺  
+**Stay healthy, sip wisely!**
